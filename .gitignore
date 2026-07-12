@@ -1,0 +1,32 @@
+node_modules/
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# Generated output
+videogen/output/
+videogen/chart_output/
+videogen/thumbnails/
+videogen/downloaded_images/
+videogen/temp_video_assets/
+output/
+temp_video_assets/
+
+# Usage telemetry
+usage_data/
+
+# Generated media
+architecture_diagram.png
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+cloud-init.txt

@@ -1,0 +1,73 @@
+{
+  "display_information": {
+    "name": "Analytivid",
+    "description": "AI Video Agent — generates professional videos from conversations, data, and project context",
+    "background_color": "#2C2D30"
+  },
+  "features": {
+    "bot_user": {
+      "display_name": "Analytivid",
+      "always_online": true
+    },
+    "slash_commands": [
+      {
+        "command": "/onboard",
+        "url": "http://40.121.34.142:3000/slack/events",
+        "description": "Generate an onboarding/training video",
+        "usage_hint": "<title> | <script or topic>",
+        "should_escape": false
+      },
+      {
+        "command": "/datavideo",
+        "url": "http://40.121.34.142:3000/slack/events",
+        "description": "Generate a data presentation video",
+        "usage_hint": "<title> | <data description>",
+        "should_escape": false
+      },
+      {
+        "command": "/analytivid",
+        "url": "http://40.121.34.142:3000/slack/events",
+        "description": "Show Analytivid help and available commands",
+        "usage_hint": "help",
+        "should_escape": false
+      }
+    ]
+  },
+  "oauth_config": {
+    "scopes": {
+      "bot": [
+        "chat:write",
+        "commands",
+        "files:write",
+        "channels:history",
+        "files:read",
+        "assistant:write",
+        "search:read.public",
+        "im:history",
+        "im:write",
+        "app_mentions:read",
+        "reactions:read",
+        "reactions:write"
+      ]
+    }
+  },
+  "settings": {
+    "event_subscriptions": {
+      "request_url": "http://40.121.34.142:3000/slack/events",
+      "bot_events": [
+        "file_shared",
+        "assistant_thread_started",
+        "assistant_thread_context_changed",
+        "app_mention",
+        "message.im"
+      ]
+    },
+    "interactivity": {
+      "is_enabled": true,
+      "request_url": "http://40.121.34.142:3000/slack/events"
+    },
+    "org_deploy_enabled": false,
+    "socket_mode_enabled": false,
+    "token_rotation_enabled": false
+  }
+}
