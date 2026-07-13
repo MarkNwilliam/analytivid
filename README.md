@@ -41,36 +41,7 @@ node app.js
 
 ## Architecture
 
-```
-Slack Workspace
-    │
-    ▼
-┌─────────────────────┐
-│   Slack Agent (JS)  │  ← assistant events, DMs, slash commands, file uploads
-│   app.js            │
-└────────┬────────────┘
-         │
-         ▼
-┌─────────────────────┐
-│   Agent Brain       │  ← GPT-5-mini with 5 tools
-│   agent-brain.js    │
-└────────┬────────────┘
-         │
-    ┌────┴────┐
-    ▼         ▼
-┌────────┐ ┌────────────┐
-│ MCP    │ │ Slack RTS  │  ← workspace search
-│ Server │ │ API        │
-└───┬────┘ └────────────┘
-    │
-    ▼
-┌─────────────────────┐
-│  Video Pipeline     │  ← Python
-│  72 scene types     │
-│  LaTeX → PDF → MP4  │
-│  AI voiceover       │
-└─────────────────────┘
-```
+![Analytivid Architecture](architecture_diagram.png)
 
 ## How it works
 

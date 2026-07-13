@@ -20,8 +20,8 @@ temp_video_assets/
 # Usage telemetry
 usage_data/
 
-# Generated media
-architecture_diagram.png
+# Generated charts
+videogen/chart_output/
 
 # OS
 .DS_Store
